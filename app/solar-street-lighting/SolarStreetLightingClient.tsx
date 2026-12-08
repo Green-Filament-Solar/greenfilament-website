@@ -458,7 +458,7 @@ export default function SolarStreetLightingClient() {
                             <div style={{ display: "inline-block", background: "#FFF3D6", border: "0.5px solid #FAC775", color: "#854F0B", fontSize: "13px", fontWeight: 500, padding: "4px 14px", borderRadius: "20px", marginBottom: "12px" }}>Why Green Filament</div>
                             <h2 style={{ fontSize: "clamp(22px, 3vw, 32px)", fontWeight: 700, color: "#1a1a1a", marginBottom: "8px" }}>The Name Villages Trust</h2>
                             <p style={{ fontSize: "14px", color: "#777", maxWidth: "420px", margin: "0 auto", lineHeight: 1.7 }}>
-                                7+ years of solar expertise. 10,000+ street lights. Odisha&apos;s most trusted solar street light supplier.
+                                8+ years of solar expertise. 10,000+ street lights. Odisha&apos;s most trusted solar street light supplier.
                             </p>
                         </div>
 

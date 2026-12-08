@@ -32,6 +32,16 @@ export const metadata: Metadata = {
   },
 };
 
+const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://greenfilament.com/#website",
+  name: "Green Filament",
+  alternateName: "Green Filament Solar",
+  url: "https://greenfilament.com/",
+};
+
+
 export default function Home() {
   return (
     <main>

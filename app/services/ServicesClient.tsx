@@ -622,7 +622,7 @@ export default function ServicesClient() {
                                     What Sets Us Apart
                                 </h2>
                                 <p style={{ fontSize: "14px", color: "#777", maxWidth: "420px", margin: "0 auto", lineHeight: 1.7 }}>
-                                    7+ years of solar expertise across Odisha and beyond.
+                                    8+ years of solar expertise across Odisha and beyond.
                                 </p>
                             </div>
 
@@ -630,7 +630,7 @@ export default function ServicesClient() {
 
                                 {[
                                     {
-                                        title: "7+ Years Experience",
+                                        title: "8+ Years Experience",
                                         desc: "Over 500 projects delivered across Odisha, Jharkhand, and beyond.",
                                         icon: (
                                             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F5A000" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

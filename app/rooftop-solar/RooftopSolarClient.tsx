@@ -122,7 +122,7 @@ export default function RooftopSolarClient() {
                         <div className="highlights-grid" style={{ maxWidth: "700px", margin: "0 auto" }}>
                             {[
                                 { text: "500+ Projects Completed" },
-                                { text: "7+ Years Experience" },
+                                { text: "8+ Years Experience" },
                                 { text: "Residential & Commercial" },
                                 { text: "End-to-End Installation" },
                             ].map((h) => (
